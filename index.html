@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GBL: The Hidden Danger - An Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#004469] text-white">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-[#8ED3FF] uppercase tracking-wider">GBL: The Hidden Danger</h1>
+            <p class="text-lg md:text-xl text-gray-300 mt-2 max-w-3xl mx-auto">An infographic on the risks of Gamma-Butyrolactone and the path to recovery.</p>
+        </header>
+
+        <main class="space-y-12">
+
+            <section id="what-is-gbl" class="bg-[#006094]/50 rounded-lg shadow-2xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#8ED3FF] mb-4 text-center">What is GBL?</h2>
+                <p class="text-center text-gray-200 max-w-4xl mx-auto mb-8">
+                    GBL (gamma-butyrolactone) is a common industrial solvent found in cleaners and paint strippers. When ingested, the body performs a rapid and dangerous chemical conversion, turning it into GHB, a powerful central nervous system depressant. This process is what makes it an unpredictable and high-risk street drug.
+                </p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8 text-center">
+                    <div class="bg-[#004469] p-4 rounded-lg shadow-lg">
+                        <p class="text-2xl font-bold">GBL</p>
+                        <p class="text-sm text-gray-400">(Industrial Chemical)</p>
+                    </div>
+                    <div class="text-4xl font-bold text-[#8ED3FF] animate-pulse">➔</div>
+                    <div class="bg-[#004469] p-4 rounded-lg shadow-lg">
+                        <p class="text-2xl font-bold text-red-400">GHB</p>
+                        <p class="text-sm text-gray-400">(CNS Depressant)</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="effects-vs-dangers" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                <div class="bg-[#006094]/50 rounded-lg shadow-2xl p-6 md:p-8 h-full">
+                    <h3 class="text-2xl font-bold text-[#8ED3FF] mb-4">The Desired Effects</h3>
+                    <p class="text-gray-200 mb-6">Users often seek GBL for its short-term euphoric and sedative effects, which can manifest within 15 to 30 minutes.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center text-lg"><span class="text-2xl mr-4">😊</span> Euphoria & Well-being</li>
+                        <li class="flex items-center text-lg"><span class="text-2xl mr-4">🗣️</span> Increased Sociability</li>
+                        <li class="flex items-center text-lg"><span class="text-2xl mr-4">🍻</span> Reduced Inhibitions</li>
+                        <li class="flex items-center text-lg"><span class="text-2xl mr-4">😴</span> Drowsiness & Sedation</li>
+                    </ul>
+                </div>
+
+                <div class="bg-red-900/40 rounded-lg shadow-2xl p-6 md:p-8 h-full">
+                    <h3 class="text-2xl font-bold text-red-300 mb-4">The Severe Dangers</h3>
+                     <p class="text-gray-200 mb-6">The conversion to GHB makes dosing extremely difficult. The line between a desired effect and a life-threatening overdose is dangerously thin. This chart illustrates the relative risk level of the most severe side effects.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="dangersChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="overdose-risk" class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                 <div class="bg-[#006094]/50 rounded-lg shadow-2xl p-6 md:p-8">
+                     <h2 class="text-3xl font-bold text-[#8ED3FF] mb-4">A Razor-Thin Margin of Error</h2>
+                     <p class="text-gray-200">
+                        Unlike many other substances, the difference between a psychoactive dose of GBL and a dose that causes unconsciousness or death can be less than a single milliliter. This tiny margin of error is why accidental overdose is incredibly common. The chart visually represents this concept: the vast majority of the dosage range falls into the high-risk overdose zone, leaving almost no room for error.
+                     </p>
+                 </div>
+                 <div class="bg-[#006094]/50 rounded-lg shadow-2xl p-6 md:p-8">
+                     <div class="chart-container h-80">
+                        <canvas id="overdoseRiskChart"></canvas>
+                    </div>
+                 </div>
+            </section>
+
+            <section id="recovery-path" class="bg-[#006094]/50 rounded-lg shadow-2xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#8ED3FF] mb-6 text-center">The Path to Recovery</h2>
+                <p class="text-center text-gray-200 max-w-4xl mx-auto mb-8">
+                    Recovery from GBL addiction is possible but requires professional medical help due to severe withdrawal symptoms. The journey follows a structured path.
+                </p>
+                <div class="flex flex-col md:flex-row justify-around items-center space-y-8 md:space-y-0 md:space-x-4">
+                    <div class="flex flex-col items-center text-center max-w-xs">
+                        <div class="bg-[#007BB8] text-white rounded-full w-24 h-24 flex items-center justify-center text-4xl font-bold shadow-lg mb-4">1</div>
+                        <h4 class="text-xl font-bold text-[#8ED3FF]">Medical Detox</h4>
+                        <p class="text-gray-300">Safely manage acute and dangerous withdrawal symptoms in a hospital or specialized treatment center. This step is critical and should never be attempted alone.</p>
+                    </div>
+                    
+                    <div class="text-4xl text-[#41A6DC] hidden md:block">➔</div>
+                     <div class="text-4xl text-[#41A6DC] md:hidden">↓</div>
+
+
+                    <div class="flex flex-col items-center text-center max-w-xs">
+                        <div class="bg-[#007BB8] text-white rounded-full w-24 h-24 flex items-center justify-center text-4xl font-bold shadow-lg mb-4">2</div>
+                        <h4 class="text-xl font-bold text-[#8ED3FF]">Rehabilitation</h4>
+                        <p class="text-gray-300">Address the psychological aspects of addiction through inpatient or outpatient programs, counseling, and therapy to develop coping strategies.</p>
+                    </div>
+
+                    <div class="text-4xl text-[#41A6DC] hidden md:block">➔</div>
+                    <div class="text-4xl text-[#41A6DC] md:hidden">↓</div>
+
+
+                    <div class="flex flex-col items-center text-center max-w-xs">
+                        <div class="bg-[#007BB8] text-white rounded-full w-24 h-24 flex items-center justify-center text-4xl font-bold shadow-lg mb-4">3</div>
+                        <h4 class="text-xl font-bold text-[#8ED3FF]">Ongoing Support</h4>
+                        <p class="text-gray-300">Join support groups like Narcotics Anonymous (NA) to build a strong community and receive long-term encouragement for sustained recovery.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="get-help" class="bg-teal-800/60 rounded-lg shadow-2xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-teal-200 mb-6 text-center">Help is Available. You Are Not Alone.</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 text-center">
+                    <div class="bg-teal-900/70 p-6 rounded-lg">
+                        <p class="text-5xl mb-2">🚨</p>
+                        <h4 class="text-xl font-bold text-teal-200">Emergency</h4>
+                        <p class="text-gray-200">If someone is unresponsive or having trouble breathing, call your local emergency number immediately.</p>
+                        <p class="text-3xl font-bold mt-2 text-white">911</p>
+                    </div>
+                    <div class="bg-teal-900/70 p-6 rounded-lg">
+                        <p class="text-5xl mb-2">📞</p>
+                        <h4 class="text-xl font-bold text-teal-200">SAMHSA Helpline</h4>
+                        <p class="text-gray-200">A free, confidential, 24/7 treatment referral and information service.</p>
+                        <p class="text-2xl font-bold mt-2 text-white">1-800-662-4357</p>
+                    </div>
+                    <div class="bg-teal-900/70 p-6 rounded-lg md:col-span-2 lg:col-span-1">
+                        <p class="text-5xl mb-2">📱</p>
+                        <h4 class="text-xl font-bold text-teal-200">Crisis Text Line</h4>
+                        <p class="text-gray-200">Connect with a crisis counselor for immediate support.</p>
+                        <p class="text-2xl font-bold mt-2 text-white">Text HOME to 741741</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-12 text-gray-400 text-sm">
+            <p>This infographic is for informational purposes only and does not constitute medical advice. Please consult a healthcare professional for substance use issues.</p>
+            <p>Generated on August 30, 2025.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const wrapLabel = (label) => {
+            if (label.length <= 16) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).trim().length > 16) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) {
+                lines.push(currentLine.trim());
+            }
+            return lines;
+        };
+        
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+
+        const dangersData = {
+            labels: [
+                'Respiratory Depression', 
+                'Loss of Consciousness & Coma', 
+                'Addiction & Dependence',
+                'Severe Withdrawal', 
+                'Seizures', 
+                'Nausea & Vomiting'
+            ].map(wrapLabel),
+            datasets: [{
+                label: 'Risk Level (1-10)',
+                data: [10, 9.5, 9, 8.5, 7, 5],
+                backgroundColor: 'rgba(252, 165, 165, 0.6)',
+                borderColor: 'rgba(239, 68, 68, 1)',
+                borderWidth: 2,
+                borderRadius: 5,
+            }]
+        };
+
+        const dangersCtx = document.getElementById('dangersChart').getContext('2d');
+        new Chart(dangersCtx, {
+            type: 'bar',
+            data: dangersData,
+            options: {
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 10,
+                        grid: { color: 'rgba(255, 255, 255, 0.1)' },
+                        ticks: { color: '#E5E7EB', font: { weight: 'bold' } }
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: { color: '#E5E7EB', font: { size: 12 } }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const overdoseRiskData = {
+            labels: ['Overdose Zone', 'Psychoactive Zone'],
+            datasets: [{
+                data: [98, 2],
+                backgroundColor: ['#b91c1c', '#41A6DC'],
+                borderColor: '#004469',
+                borderWidth: 4,
+                hoverOffset: 4
+            }]
+        };
+
+        const overdoseRiskCtx = document.getElementById('overdoseRiskChart').getContext('2d');
+        new Chart(overdoseRiskCtx, {
+            type: 'doughnut',
+            data: overdoseRiskData,
+            options: {
+                maintainAspectRatio: false,
+                responsive: true,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#E5E7EB',
+                            font: { size: 14 }
+                        }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Conceptual Margin of Error in Dosing',
+                        color: '#8ED3FF',
+                        font: { size: 16, weight: 'bold' }
+                    },
+                     tooltip: {
+                        callbacks: {
+                           title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
